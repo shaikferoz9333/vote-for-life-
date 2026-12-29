@@ -1,0 +1,29 @@
+# Environment & secrets (none used in this static app, kept for safety)
+.env
+.env.*
+*.pem
+*.key
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor & IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+
+# Node / package caches (if tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*

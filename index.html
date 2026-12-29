@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vote for Life — Civic Guide for First-Time Voters</title>
+  <meta name="description" content="A clear, engaging civic learning platform for first-time Indian voters covering Parliament, MLA, MP, Ministers, Local Governance, the Election Commission, the Constitution, national and Telangana turnout data, and an interactive quiz." />
+  <link rel="icon" type="image/jpeg" href="assets/vote-for-life-logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <button
+          type="button"
+          class="brand-logo-btn"
+          id="logo-preview-btn"
+          aria-label="Enlarge Vote for Life logo"
+          title="Tap to view full logo"
+        >
+          <img
+            src="assets/vote-for-life-logo.jpg"
+            alt="Vote for Life emblem showing an inked voting finger rising from an open book surrounded by Education, Health, Employment, Good Governance, and Better Future"
+            class="brand-logo-img"
+            width="44"
+            height="44"
+          />
+        </button>
+        <a href="#/home" class="brand" id="brand-link" aria-label="Vote for Life Home">
+          <span class="brand-text">
+            <span class="brand-name">Vote for Life</span>
+            <span class="brand-tag">First-Time Voter Guide</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#/home" class="nav-link" data-route="home" id="nav-home">Home</a>
+        <a href="#/learn/guide" class="nav-link" data-route="learn" id="nav-learn">Learn</a>
+        <a href="#/why-vote" class="nav-link" data-route="why-vote" id="nav-why-vote">Why Should We Vote</a>
+        <a href="#/impact" class="nav-link" data-route="impact" id="nav-impact">Why Every Vote Matters</a>
+        <a href="#/constitution" class="nav-link" data-route="constitution" id="nav-constitution">Constitution</a>
+        <a href="#/quiz" class="nav-link" data-route="quiz" id="nav-quiz">Quiz</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#/home" class="mobile-nav-link" data-route="home">Home</a>
+      <a href="#/learn/guide" class="mobile-nav-link" data-route="learn">Learn</a>
+      <a href="#/why-vote" class="mobile-nav-link" data-route="why-vote">Why Should We Vote</a>
+      <a href="#/impact" class="mobile-nav-link" data-route="impact">Why Every Vote Matters</a>
+      <a href="#/constitution" class="mobile-nav-link" data-route="constitution">Constitution</a>
+      <a href="#/quiz" class="mobile-nav-link" data-route="quiz">Quiz</a>
+    </div>
+  </header>
+
+  <main id="app" class="app-main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Vote for Life</strong>
+        <p>Non-partisan civic clarity for India’s first-time voters. Vote for development, never for money, caste, or religion.</p>
+      </div>
+      <div class="footer-links" aria-label="Footer navigation">
+        <a href="#/learn/guide">Step-by-Step Guide</a>
+        <a href="#/learn/parliament">Parliament</a>
+        <a href="#/learn/mla">MLA</a>
+        <a href="#/learn/mp">MP</a>
+        <a href="#/learn/ministers">Ministers</a>
+        <a href="#/learn/local">Local Governance</a>
+        <a href="#/learn/eci">Election Commission</a>
+        <a href="#/why-vote">Why Should We Vote</a>
+        <a href="#/impact">Why Every Vote Matters</a>
+        <a href="#/constitution">Constitution</a>
+        <a href="#/quiz">Quiz</a>
+      </div>
+      <p class="footer-meta">
+        Turnout statistics sourced from Election Commission of India (ECI), CEO Telangana &amp; PIB statistical releases (1951–2024).
+      </p>
+    </div>
+  </footer>
+
+  <div class="logo-modal" id="logo-modal" role="dialog" aria-modal="true" aria-label="Full Vote for Life logo" hidden>
+    <div class="logo-modal-card">
+      <button type="button" class="logo-modal-close" id="logo-modal-close" aria-label="Close logo preview">×</button>
+      <img
+        src="assets/vote-for-life-logo-full.jpg"
+        alt="Full Vote for Life logo reading Education, Health, Employment, Good Governance, Better Future — Vote for Life: The Power of Your Vote, Empowering New Voters"
+        class="logo-modal-img"
+      />
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
